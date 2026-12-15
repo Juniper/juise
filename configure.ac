@@ -9,7 +9,7 @@
 # LICENSE.
 
 AC_PREREQ([2.72])
-AC_INIT([juise],[3.0.0],[phil@juniper.net])
+AC_INIT([juise],[3.1.0],[phil@juniper.net])
 AM_INIT_AUTOMAKE([-Wall -Werror foreign -Wno-portability])
 
 case $prefix in
